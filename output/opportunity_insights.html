@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Housing Opportunity Insights — 5-State Midwest Region</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: #f4f6f9;
+    color: #2c3e50;
+    line-height: 1.7;
+  }
+  header {
+    background: linear-gradient(135deg, #2c3e50, #3498db);
+    color: white;
+    padding: 40px;
+    text-align: center;
+  }
+  header h1 { font-size: 2rem; margin-bottom: 8px; }
+  header p { opacity: 0.85; font-size: 1rem; }
+  .badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 20px;
+    padding: 4px 14px;
+    font-size: 0.8rem;
+    margin-top: 10px;
+  }
+  .container { max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+  .stats-bar {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+  }
+  .stat {
+    background: white;
+    border-radius: 10px;
+    padding: 16px 24px;
+    flex: 1;
+    min-width: 140px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  }
+  .stat .number { font-size: 1.8rem; font-weight: 700; color: #3498db; }
+  .stat .label { font-size: 0.8rem; color: #7f8c8d; margin-top: 4px; }
+  .insight-card {
+    background: white;
+    border-radius: 12px;
+    padding: 32px;
+    margin-bottom: 28px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    border-left: 4px solid #3498db;
+  }
+  .insight-card.green  { border-left-color: #2ecc71; }
+  .insight-card.orange { border-left-color: #e67e22; }
+  .insight-card.purple { border-left-color: #9b59b6; }
+  .insight-card h2 {
+    font-size: 1.25rem;
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .insight-card p { margin-bottom: 14px; font-size: 0.97rem; }
+  .insight-card p:last-child { margin-bottom: 0; }
+  .state-block {
+    background: #f8f9fa;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-bottom: 12px;
+  }
+  .state-block h3 {
+    font-size: 1rem;
+    color: #3498db;
+    margin-bottom: 6px;
+  }
+  .state-block p { margin: 0; font-size: 0.95rem; }
+  .ai-badge {
+    font-size: 0.72rem;
+    background: #eaf4ff;
+    color: #3498db;
+    border: 1px solid #bee3f8;
+    border-radius: 12px;
+    padding: 2px 10px;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+  }
+  footer {
+    text-align: center;
+    padding: 30px;
+    color: #95a5a6;
+    font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Housing Opportunity Insights</h1>
+  <p>5-State Midwest Region · ACS 2020–2024 · 9,779 Census Tracts</p>
+  <div class="badge">AI-Generated Analysis · June 07, 2026</div>
+</header>
+
+<div class="container">
+
+  <div class="stats-bar">
+    <div class="stat"><div class="number">9,779</div><div class="label">Tracts Analyzed</div></div>
+    <div class="stat"><div class="number">67.9</div><div class="label">Mean Opp. Score</div></div>
+    <div class="stat"><div class="number">1,922</div><div class="label">High Opp. Tracts</div></div>
+    <div class="stat"><div class="number">446</div><div class="label">GQ Tracts Excluded</div></div>
+    <div class="stat"><div class="number">5</div><div class="label">States</div></div>
+  </div>
+
+  <div class="insight-card">
+    <h2>🗺️ Regional Overview <span class="ai-badge">AI Analysis</span></h2>
+    <p>## Midwest Housing Opportunity: A Region of Subtle Contrasts and Hidden Pressures</p><p>Across 9,779 census tracts spanning Illinois, Minnesota, Wisconsin, Iowa, and Michigan, the five-state Midwest region presents a deceptively stable housing opportunity picture — but stability at the aggregate level can mask meaningful stress beneath the surface. The regional mean opportunity score of 67.9 (median: 68.8) reflects a landscape dominated by moderate-tier tracts: fully 76% of all tracts — 7,459 of 9,779 — fall into the "Moderate Opportunity" category, while only 1,922 (roughly 20%) qualify as High Opportunity. More telling is what sits at the bottom: just 398 tracts are rated Below Average or Low Opportunity combined, but their concentration in specific geographies — almost certainly inner-ring urban cores and distressed rural counties — signals that housing disadvantage in this region is spatially concentrated rather than broadly distributed. The near-absence of "Low Opportunity" tracts (only 14 across five states) should not be read as near-universal health; it likely reflects the scoring methodology's ability to distinguish extreme distress, which is rare here, from chronic moderate underperformance, which is pervasive.</p><p>Minnesota and Iowa lead the region on opportunity scores — 69.0 and 68.9, respectively — but for very different reasons, and the distinction matters for policy. Minnesota's edge is wealth-driven: its median household income of $85,726 is the highest in the region by a substantial margin, outpacing second-place Illinois by over $5,800 and Iowa by more than $12,600. Yet Minnesota also carries the region's highest median home value at $313,650 — nearly 75% more expensive than Iowa's $178,550 — meaning its opportunity score reflects economic strength rather than affordability. Iowa, by contrast, earns its score the old-fashioned way: modest but adequate incomes paired with genuinely low home prices create accessible entry points for buyers and manageable rent burdens for tenants. Policymakers should resist treating these two states as interchangeable success stories. Minnesota's housing opportunity is real but fragile — highly dependent on continued income growth to offset an accelerating price environment. Iowa's opportunity is more durable and replicable, rooted in a price-to-income relationship that most of its peers have lost.</p><p>Michigan and Wisconsin, both scoring 66.8, represent the region's underperformers, and the cost burden data reveals why. Wisconsin's mean cost burden index of 97.1 — the second highest in the region — indicates that housing costs are consuming income at rates approaching or exceeding affordability thresholds across a wide swath of its tracts. Illinois stands out even more starkly: despite a median income of $79,846 (second highest in the region) and a median home value of $245,300 (middle of the pack), Illinois posts the region's highest mean cost burden at 113.4, the only state to breach the 100 threshold. This is a critical signal. An index above 100 implies that in the average Illinois tract, housing cost growth has outpaced income growth, or that high-cost urban tracts — Chicago's metro and its inner suburbs account for 3,148 of the state's tracts — are pulling costs above what resident incomes can comfortably absorb. Illinois demonstrates that above-average incomes do not automatically translate to affordability when price pressures concentrate in major metros.</p><p>For regional housing policy, this data argues against one-size-fits-all intervention strategies. The suburban and mixed-use geography is dominant — 6,363 tracts, or 65% of the region — which means the most consequential policy levers lie not in urban cores or rural counties, but in the messy middle: older suburbs, mid-sized cities, and satellite communities where zoning reform, infrastructure investment, and workforce housing programs could shift large numbers of tracts from Moderate to High Opportunity at relatively modest cost. Iowa's affordability model deserves deliberate study by Wisconsin and Michigan, where cost burdens are rising faster than scores suggest. And Illinois faces the most urgent structural challenge: a high-income, high-cost, high-burden profile that requires density-enabling land use reform in its metro core far more than income subsidies alone can address. The region is not in crisis — but the window to act before moderate stress becomes entrenched disadvantage is narrowing, particularly in Great Lakes states where population loss reduces the political constituency for housing investment precisely when it is most needed.</p>
+  </div>
+
+  <div class="insight-card green">
+    <h2>📊 State-by-State Summary <span class="ai-badge">AI Analysis</span></h2>
+    <p>## Midwest Housing Opportunity Analysis: Top and Bottom Census Tracts</p><p>---</p><p>**Illinois**</p><p>Illinois' top performers are a portrait of Chicago's affluent collar counties — Kane, DuPage, Lake, and Will — where median household incomes uniformly hit the Census Bureau's $250,001 cap and cost burden rates range from 0% to 16%, meaning nearly all residents can comfortably afford their housing. The bottom five tell a starkly different story: all five are in Cook County, and the cost-burden figures appear to reflect raw counts of burdened households rather than percentages, with Tract 814.03 recording 1,585 — the highest in the dataset — against a median income of $110,327 paired with a median home value of $854,700, a mismatch that signals a dense, high-cost urban environment where even moderate earners are squeezed. What's most striking is that the geographic pattern is nearly absolute — Illinois' housing opportunity crisis is not statewide but concentrated almost entirely within one county, suggesting that Cook County's policy environment, land costs, and income inequality are doing the heavy lifting in dragging down the state's bottom tier.</p><p>---</p><p>**Minnesota**</p><p>Minnesota's top tracts are dominated by Hennepin County (four of five), with incomes ranging from $232,780 to $250,001 and home values from $492,800 to $860,500 — but the outlier worth noting is Olmsted County Tract 12.03, centered on Rochester, which scores 96.3 with zero cost-burdened households, pointing to Mayo Clinic's economic anchor as a driver of high-income, affordable-relative-to-income housing conditions outside the metro. The lowest-scoring tract in the entire five-state dataset is Minnesota's own Census Tract 19 in St. Louis County, which scores a 0.0 — a median household income of just $16,678 against a median home value of $557,900 represents a price-to-income ratio exceeding 33x, an almost incomprehensible affordability gap likely reflecting a small, isolated rural or tribal community. The bottom tier otherwise clusters in Hennepin County suburban and mixed tracts with incomes in the $37,000–$50,000 range facing home values of $324,200–$519,600, illustrating that Minneapolis-area suburban sprawl has created affordability traps for working-class households who are geographically proximate to opportunity but financially excluded from it.</p><p>---</p><p>**Wisconsin**</p><p>Wisconsin's top-performing tracts are notable for being anchored in Milwaukee County — an urban county more commonly associated with segregation and disinvestment — where Tracts 702 and 351 post incomes of $224,750 and $220,250 respectively with 0% cost burden, almost certainly representing the wealthy lakefront suburbs of Whitefish Bay or Fox Point that sit within Milwaukee County's borders and skew its averages upward. The bottom five reveal a surprising pattern: three of the five lowest-scoring tracts are in Dane County, home to Madison, where incomes between $41,620 and $60,865 collide with home values of $388,000 to $631,000 — a byproduct of Madison's university-driven housing market, where student and service-worker households face costs calibrated to a UW-Madison professional class. This intra-county polarization within Dane County — which simultaneously holds both a top-five and three bottom-five tracts — is a textbook case of how a single high-growth metro can generate extreme opportunity inequality within its own boundaries.</p><p>---</p><p>**Iowa**</p><p>Iowa's top tracts are anchored in Polk County (Des Moines), Scott County (Davenport), and Linn County (Cedar Rapids), with incomes ranging from $151,932 to $198,056 and home values between $309,700 and $505,400 — notably, Iowa's best tracts have home values roughly 40–50% lower than Illinois' or Minnesota's top tracts, meaning high opportunity here is partly a function of genuine affordability rather than just extreme wealth. The bottom performers are concentrated in university counties — Story County (Iowa State, Ames) and Johnson County (University of Iowa, Iowa City) — where median incomes of $30,271 to $39,375 face home values of $294,900 to $425,000, a dynamic driven by large student populations that depress measured income while inflating rental and ownership demand. Iowa's data carries an important policy implication: the state's overall housing cost structure is more moderate than its neighbors, yet university towns are generating localized affordability crises that likely require student-housing-specific supply interventions rather than broad statewide tools.</p><p>---</p><p>**Michigan**</p><p>Michigan's top five are split between Wayne County (specifically the Grosse Pointe communities, which sit within Wayne County despite their affluence), Oakland County, and Washtenaw County, with incomes at or near the $250,001 ceiling and home values from $643,000 to $865,400 — and notably, four of the five top tracts report zero cost-burdened households, suggesting these are among the most financially comfortable residential pockets in the entire Midwest dataset. The bottom is anchored by Ingham County Tract 41 (Lansing), which scores just 3.5 with a $22,045 median income and $248,600 home value — the lowest income of any bottom-tract in the dataset — but three of the remaining four low scorers are in Washtenaw County, where incomes of $27,148 to $36,105 face home values of $473,300 to $626,000, reflecting Ann Arbor's exceptionally heated housing market driven by University of Michigan demand. Michigan thus mirrors Iowa's university-town problem but at a dramatically higher price level: Ann Arbor's bottom tracts face home values nearly twice those of Iowa City's worst tracts while earning comparable or lower incomes, making Washtenaw County's affordability crisis arguably the most severe university-market failure in this entire regional analysis.</p>
+  </div>
+
+  <div class="insight-card orange">
+    <h2>⚠️ Outlier Tracts <span class="ai-badge">AI Analysis</span></h2>
+    <p>## Notable Outlier Patterns in Regional Housing Data</p><p>The first cluster of outliers — low-population, high-opportunity tracts — reveals a recurring measurement challenge in Census-based analysis: small sample sizes can produce artificially extreme scores that overstate a tract's true character. All ten of these tracts fall between 1,052 and 1,935 residents, well below a typical tract's 2,500–8,000 person range. More tellingly, several report median household incomes at or near the Census Bureau's top-code ceiling of $250,001 — a statistical artifact, not a real number, indicating that so many households exceeded the measurable threshold that the median itself hit the cap. Two tracts in Cook County (623 and 819) are classified as "Rural" despite sitting within one of the nation's most densely developed metro areas, suggesting boundary irregularities or land-use classifications that don't reflect surrounding conditions. When a tract of 1,052 people in Lake County scores 96.1 on opportunity while reporting a $242,000 median income, analysts should treat that figure as a signal to investigate further, not a benchmark to target.</p><p>The second cluster — high-income tracts with extreme cost-burden figures — is arguably more alarming, and harder to explain away as mere data noise. Census Tract 8330 in Cook County reports a cost-burden count of 335 households despite a median income of $192,016, and Tract 710.19 in Washington County, Minnesota reports 326 cost-burdened households against a $183,050 median. These are not low-income communities struggling with affordability in the conventional sense; they are wealthy-on-paper communities where a substantial share of residents — likely renters, recent buyers, or households carrying outsized mortgage debt — are spending more than 30% of their income on housing. This pattern is consistent with neighborhoods undergoing rapid price appreciation, where new entrants pay market-rate prices that legacy income figures don't yet reflect. The near-uniform concentration of these cases in Cook County is itself a geographic signal: suburban Chicago's housing market appears to be generating wealth-affordability mismatches at scale that other Midwestern metros are not.</p><p>For policymakers and investors, these two outlier types cut in opposite directions but carry the same warning: **opportunity scores are composites, and composites can obscure contradictions**. A tract scoring 96.8 on opportunity with a population under 2,000 may reflect a gated enclave, a golf course community, or a Census boundary anomaly — none of which represent scalable housing opportunity for working families. Conversely, a tract scoring 81.8 with a six-figure median income but 223 cost-burdened households is not a housing success story; it is a market under stress that an aggregate score flatters. Analysts should routinely flag any tract below 2,000 residents or above a cost-burden count of 150 for manual review before incorporating scores into siting decisions, subsidy allocations, or investment underwriting. Treating these scores as raw inputs rather than vetted conclusions is the difference between informed policy and expensive misdirection.</p>
+  </div>
+
+  <div class="insight-card purple">
+    <h2>🏘️ Urban-Rural Dynamics <span class="ai-badge">AI Analysis</span></h2>
+    <p>## Urban-Rural Housing Opportunity in the Midwest: A Five-State Analysis</p><p>The opportunity gap across the urban-rural spectrum in this region is real but more compressed than conventional wisdom might suggest. Urban census tracts score highest on the composite housing opportunity index at 70.72, followed closely by suburban/mixed tracts at 68.50 — a modest 2.2-point spread. The more telling divide is between those two categories and rural tracts, which score a full 11 points lower at 59.37. What's striking is that suburban communities perform nearly as well as urban cores on opportunity metrics despite having meaningfully lower home values and incomes. This suggests that suburban tracts in this five-state region may be hitting a kind of "sweet spot" — sufficient infrastructure, labor market access, and housing stock stability — without the cost pressures that erode urban opportunity scores. Rural communities, by contrast, face structural headwinds that no single policy lever can easily address.</p><p>The affordability paradox in rural Midwest housing deserves careful scrutiny, because the raw numbers can be deeply misleading. Yes, rural home values average $176,795 — roughly 44% below urban levels ($315,183) and 33% below suburban ($264,937). On the surface, that looks like a bargain. But rural median household incomes average just $59,069, compared to $98,052 in urban tracts — a 66% income disadvantage relative to urban areas, while the home value discount is only 44%. In practical terms, a rural household buying at the area median must stretch further relative to income than the raw price tag implies. Meanwhile, rural cost burden scores of 66.96 versus 128.66 in urban tracts confirm that urban renters and buyers face far more acute monthly payment stress — but that urban figure partly reflects higher earners competing in a supply-constrained market. The rural vacancy rate of 28% (versus just 4% urban) tells a different story entirely: rural housing markets have abundant supply, but not necessarily the *right* supply in the *right* condition, and without income growth, low prices alone cannot generate opportunity.</p><p>For working families — teachers, healthcare workers, tradespeople — the data paints a complicated picture with no clean winner between rural and urban Midwest communities. Urban tracts offer the highest incomes and strongest opportunity scores, but cost burden averages of 128.66 suggest that a significant share of households are already paying well above manageable thresholds, and a 4% vacancy rate means there is almost no slack in the market for new entrants. Rural areas offer low prices and abundant vacancy, but the $59,069 average income leaves limited capacity to build equity or absorb unexpected costs, and thin labor markets reduce economic resilience. Suburban and mixed tracts emerge as the most balanced environment: $82,944 average incomes, home values under $265,000, and an opportunity score within 2 points of urban — suggesting these communities may offer the most realistic path to housing stability for middle-income Midwest families. Policymakers targeting working-family housing access should resist framing this as simply a rural affordability story or an urban supply story; the data argues for targeted income and infrastructure investment in rural communities alongside continued density and affordability work in urban cores.</p>
+  </div>
+
+</div>
+
+<footer>
+  Analysis generated using ACS 2020–2024 5-Year Estimates · 
+  Group quarters tracts excluded · 
+  Opportunity score: weighted composite of income, cost burden, vacancy, and price-to-income ratio ·
+  AI insights generated via Anthropic Claude API
+</footer>
+
+</body>
+</html>
